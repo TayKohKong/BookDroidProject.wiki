@@ -12,11 +12,11 @@
 
 ### Sort (Default: createdAt,DESC)
 * available key:
-id
-** code
-** name
-** description
-** status.{_id/code/description_}
+  * id
+  * code
+  * name
+  * description
+  * status.{_id/code/description_}
 ** currency `->` operationLimitFees.currencyType.{_id/code/name_}
 ** operationType.{_id/code/name_}
 ** fee `->` operationLimitFees.fee
