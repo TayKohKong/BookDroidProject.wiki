@@ -1,14 +1,3 @@
-:page-layout: docs
-ifndef::env-site[]
-:idprefix:
-:icons: font
-:toc: right
-:toclevels: 5
-:sectnums:
-:sectnumlevels: 5
-:idseparator: -
-endif::[]
-
 ## Get List
 
 ### Endpoint
