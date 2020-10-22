@@ -25,8 +25,6 @@
   * sdrCode `->` operationLimitFees.sdrCode
   * createdAt
   * updatedAt
-  * createdBy
-  * updatedBy
 
 ### Response Structure
 ```json
