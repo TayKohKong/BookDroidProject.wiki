@@ -1,7 +1,7 @@
 ## Get List
 
 ### Endpoint
-`*GET*` */api/v1/operation-types
+`*GET*` */api/v1/operation-types*
 
 ### Response Structure
 ```json
