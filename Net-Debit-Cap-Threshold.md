@@ -1,7 +1,7 @@
 ## Get List
 
 ### Endpoint
-`*GET*` */api/v1/debit-cap-thresholds
+`*GET*` */api/v1/debit-cap-thresholds*
 
 
 ### Response Structure
