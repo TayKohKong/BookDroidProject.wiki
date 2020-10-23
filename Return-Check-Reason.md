@@ -1,7 +1,7 @@
 ## Get List
 
 ### Endpoint
-`*GET*` */api/v1/returned-check-reasons
+`*GET*` */api/v1/returned-check-reasons*
 
 ### Params
 * q: String (search include: code, name)
