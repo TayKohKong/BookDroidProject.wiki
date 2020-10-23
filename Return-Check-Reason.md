@@ -134,13 +134,62 @@
 }
 ```
 
-## Get List Names
+## Get Detail by Id
 
 ### Endpoint
-`*GET*` */api/v1/operations/list-name*
+`*GET*` */api/v1/returned-check-reasons/{returnCheckReasonId}*
 
-### Param
-type*: String (Static Values: payment/rejected)
+### Path Variable
+returnCheckReasonId*: Long
+
+### Params
+* currencyId: Long (required)
+
+### Response Structure
+```json
+{
+    "status": {
+        "errorCode": 0,
+        "errorMessage": ""
+    },
+    "data": {
+        "id": 1,
+        "status": {
+            "id": 1,
+            "name": "Active",
+            "description": "Active"
+        },
+        "code": "RCR001",
+        "reason": "Returned Check Reason 1",
+        "payerParty": {
+            "id": 1,
+            "name": "Creditor",
+            "description": null
+        },
+        "currency": {
+            "id": 1,
+            "code": "USD",
+            "name": "US Dollar"
+        },
+        "fee": 1000,
+        "createdAt": "2020-07-08 07:35:46",
+        "createdBy": {
+            "id": 1,
+            "name": "nbc-admin"
+        },
+        "updatedBy": {
+            "id": 1,
+            "name": "nbc-admin"
+        },
+        "updatedAt": "2020-07-08 07:35:48"
+    }
+}
+```
+
+## Get List Code
+
+### Endpoint
+`*GET*` */api/v1/returned-check-reasons/list-reason*
 
 ### Response Structure
 ```json
@@ -152,32 +201,18 @@ type*: String (Static Values: payment/rejected)
     "data": [
         {
             "id": 1,
-            "code": "OT001",
-            "name": "Check Payment",
-            "fees": [
-                {
-                    "currency": {
-                        "id": 2,
-                        "code": "KHR",
-                        "name": "Khmer Riel"
-                    },
-                    "min": 1000,
-                    "max": 10000,
-                    "fee": 400,
-                    "sdrCode": "101000"
-                },
-                {
-                    "currency": {
-                        "id": 1,
-                        "code": "WON",
-                        "name": "Korean Won"
-                    },
-                    "min": 1,
-                    "max": 100,
-                    "fee": 100,
-                    "sdrCode": "102000"
-                }
-            ]
+            "code": "RCR001",
+            "reason": "Returned Check Reason 1"
+        },
+        {
+            "id": 2,
+            "code": "RCR002",
+            "reason": "Returned Check Reason 2"
+        },
+        {
+            "id": 3,
+            "code": "RCR003",
+            "reason": "Returned Check Reason 3"
         }
     ]
 }
