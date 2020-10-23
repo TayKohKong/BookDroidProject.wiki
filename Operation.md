@@ -17,12 +17,7 @@
   * name
   * description
   * status.{_id/code/description_}
-  * currency `->` operationLimitFees.currencyType.{_id/code/name_}
   * operationType.{_id/code/name_}
-  * fee `->` operationLimitFees.fee
-  * min `->` operationLimitFees.min
-  * max `->` operationLimitFees.max
-  * sdrCode `->` operationLimitFees.sdrCode
   * createdAt
   * updatedAt
 
